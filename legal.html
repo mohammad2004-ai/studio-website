@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legal — Masar Studio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skipLink">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span data-i18n="brand">Masar Studio</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="index.html#services" data-i18n="navServices">Services</a>
+        <a href="index.html#projects" data-i18n="navProjects">Projects</a>
+        <a href="store.html" data-i18n="navStore">E-Store</a>
+        <a href="index.html#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="lang-toggle" type="button" class="btn btn-ghost" aria-label="Switch language to Arabic">العربية</button>
+        <button id="theme-toggle" type="button" class="btn btn-ghost btn-icon" aria-label="Switch to dark mode" aria-pressed="false">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container legal-wrapper">
+      <h1 data-i18n="legalTitle">Legal Information</h1>
+      <p data-i18n="legalSubtitle">Clear policies explaining how Masar Studio handles data and demo store terms.</p>
+
+      <div class="tablist" role="tablist" aria-label="Legal sections">
+        <button
+          id="tab-privacy"
+          type="button"
+          class="tab-btn"
+          role="tab"
+          aria-selected="true"
+          aria-controls="panel-privacy"
+          data-tab="privacy"
+          data-i18n="tabPrivacy"
+        >
+          Privacy Policy
+        </button>
+        <button
+          id="tab-terms"
+          type="button"
+          class="tab-btn"
+          role="tab"
+          aria-selected="false"
+          aria-controls="panel-terms"
+          tabindex="-1"
+          data-tab="terms"
+          data-i18n="tabTerms"
+        >
+          Terms &amp; Conditions
+        </button>
+      </div>
+
+      <!-- Privacy Policy Panel -->
+      <section id="panel-privacy" class="tabpanel" role="tabpanel" aria-labelledby="tab-privacy">
+        <h2 data-i18n="privTitle">Privacy Policy</h2>
+        <p data-i18n="privUpdated">Last updated: December 2026</p>
+
+        <h3 data-i18n="privH1">1. Information We Store Locally</h3>
+        <p data-i18n="privP1">This demo website does not require accounts or store personal information on a backend server. Preferences such as theme (light/dark), language (EN/AR), store view mode, and shopping cart items are saved locally in your browser via localStorage.</p>
+
+        <h3 data-i18n="privH2">2. Third-Party API Requests</h3>
+        <p data-i18n="privP2">The E-Store page fetches sample catalog data from the public Fake Store API (fakestoreapi.com). No payment details or personal identifiers are transmitted.</p>
+
+        <h3 data-i18n="privH3">3. Clearing Your Data</h3>
+        <p data-i18n="privP3">You can remove all locally stored preferences and cart items at any time by clearing your browser's site data for this page.</p>
+
+        <h3 data-i18n="privH4">4. Contact Regarding Privacy</h3>
+        <p data-i18n="privP4">If you have any questions about this policy, contact our team at hello@masarstudio.example.</p>
+      </section>
+
+      <!-- Terms & Conditions Panel -->
+      <section id="panel-terms" class="tabpanel" role="tabpanel" aria-labelledby="tab-terms" hidden>
+        <h2 data-i18n="termsTitle">Terms &amp; Conditions</h2>
+        <p data-i18n="termsUpdated">Last updated: December 2026</p>
+
+        <h3 data-i18n="termsH1">1. Demo Purpose</h3>
+        <p data-i18n="termsP1">Masar Studio's website and E-Store are provided for demonstration and portfolio purposes only. No real orders are processed and no financial charges occur.</p>
+
+        <h3 data-i18n="termsH2">2. Product Data &amp; Availability</h3>
+        <p data-i18n="termsP2">Product names, images, descriptions, and prices displayed in the E-Store come directly from Fake Store API and may change without notice.</p>
+
+        <h3 data-i18n="termsH3">3. Intellectual Property</h3>
+        <p data-i18n="termsP3">The layout, design system, and code structure of Masar Studio are original works created for this software studio showcase.</p>
+
+        <h3 data-i18n="termsH4">4. Updates to These Terms</h3>
+        <p data-i18n="termsP4">We may revise these terms periodically to reflect new features or demo updates. Continued use of the site indicates acceptance of the latest version.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span data-i18n="brand">Masar Studio</span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="index.html" data-i18n="footerHome">Home</a></li>
+        <li><a href="store.html" data-i18n="footerStore">E-Store</a></li>
+        <li><a href="legal.html#privacy" data-i18n="footerPrivacy">Privacy Policy</a></li>
+        <li><a href="legal.html#terms" data-i18n="footerTerms">Terms &amp; Conditions</a></li>
+      </ul>
+      <p class="footer-copy" data-i18n="footerCopy">© 2026 Masar Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/legal.js"></script>
+</body>
+</html>
