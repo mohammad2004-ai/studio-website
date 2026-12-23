@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masar Studio — Software Engineering &amp; Digital Products</title>
+  <meta name="description" content="Masar Studio builds fast, accessible web and mobile software products." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skipLink">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span data-i18n="brand">Masar Studio</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html" aria-current="page" data-i18n="navHome">Home</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="store.html" data-i18n="navStore">E-Store</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="lang-toggle" type="button" class="btn btn-ghost" aria-label="Switch language to Arabic">العربية</button>
+        <button id="theme-toggle" type="button" class="btn btn-ghost btn-icon" aria-label="Switch to dark mode" aria-pressed="false">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero reveal">
+      <div class="container hero-grid">
+        <div>
+          <span class="section-eyebrow" data-i18n="heroEyebrow">Software Engineering Studio</span>
+          <h1 data-i18n="heroTitle">We design &amp; build reliable web products.</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            From responsive frontends to scalable APIs, Masar Studio partners with teams to ship clean, accessible software faster.
+          </p>
+          <div class="hero-actions">
+            <a href="store.html" class="btn btn-primary">
+              <span data-i18n="heroPrimaryCta">Explore E-Store Demo</span>
+              <span class="icon-directional" aria-hidden="true">→</span>
+            </a>
+            <a href="#services" class="btn btn-secondary" data-i18n="heroSecondaryCta">Our Services</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Studio highlights">
+          <div class="cube-stage" aria-hidden="true">
+            <div class="cube-scene">
+              <div class="cube">
+                <span class="cube-face cube-front"></span>
+                <span class="cube-face cube-back"></span>
+                <span class="cube-face cube-right"></span>
+                <span class="cube-face cube-left"></span>
+                <span class="cube-face cube-top"></span>
+                <span class="cube-face cube-bottom"></span>
+              </div>
+            </div>
+            <p class="cube-caption" data-i18n="cubeCaption">Interactive 3D · RTL/LTR · Dark/Light</p>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-box">
+              <span class="metric-value">40+</span>
+              <span class="metric-label" data-i18n="metricProjects">Shipped Projects</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-value">99.9%</span>
+              <span class="metric-label" data-i18n="metricUptime">Avg. Uptime</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-value">100</span>
+              <span class="metric-label" data-i18n="metricAccess">Accessibility Focus</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-value">2x</span>
+              <span class="metric-label" data-i18n="metricSpeed">Faster Delivery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section section-alt reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="servicesEyebrow">What We Do</span>
+          <h2 data-i18n="servicesTitle">Core Services</h2>
+          <p data-i18n="servicesDesc">Focused engineering services tailored for modern startups and growing businesses.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">💻</div>
+            <h3 data-i18n="svc1Title">Web Applications</h3>
+            <p data-i18n="svc1Desc">Fast, responsive, bilingual (RTL/LTR) interfaces built with semantic HTML, modern CSS, and clean JavaScript.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🎨</div>
+            <h3 data-i18n="svc2Title">UI Systems &amp; Design</h3>
+            <p data-i18n="svc2Desc">Consistent component libraries with light/dark theming, accessible contrast, and smooth micro-interactions.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🔌</div>
+            <h3 data-i18n="svc3Title">API &amp; Integrations</h3>
+            <p data-i18n="svc3Desc">Clean client-side integrations with REST APIs, smart caching, loading states, and resilient error handling.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="projectsEyebrow">Showcase</span>
+          <h2 data-i18n="projectsTitle">Featured Projects</h2>
+          <p data-i18n="projectsDesc">Explore our live interactive demos and see what is coming next from the studio.</p>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Active Project: E-Store -->
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🛒</div>
+            <h3 data-i18n="proj1Title">E-Store</h3>
+            <p data-i18n="proj1Desc">Interactive online storefront powered by Fake Store API with debounced search, filters, sorting, pagination, and a persistent cart.</p>
+            <div class="card-footer">
+              <span class="badge badge-active" data-i18n="badgeLive">Live</span>
+              <a href="store.html" class="btn btn-primary">
+                <span data-i18n="proj1Cta">Open Store</span>
+                <span class="icon-directional" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Disabled Project 2 -->
+          <article class="card card--disabled" aria-disabled="true" tabindex="0">
+            <span class="card-tooltip" role="tooltip" data-i18n="tooltipUnavailable">Unavailable</span>
+            <div class="card-icon" aria-hidden="true">📋</div>
+            <h3 data-i18n="proj2Title">TaskFlow Board</h3>
+            <p data-i18n="proj2Desc">Lightweight sprint and kanban workspace built for remote product teams with offline support.</p>
+            <div class="card-footer">
+              <span class="badge badge-muted" data-i18n="badgeComingSoon">Coming soon</span>
+            </div>
+          </article>
+
+          <!-- Disabled Project 3 -->
+          <article class="card card--disabled" aria-disabled="true" tabindex="0">
+            <span class="card-tooltip" role="tooltip" data-i18n="tooltipUnavailable">Unavailable</span>
+            <div class="card-icon" aria-hidden="true">📊</div>
+            <h3 data-i18n="proj3Title">Pulse Analytics</h3>
+            <p data-i18n="proj3Desc">Privacy-first website metrics dashboard with crisp real-time visualizations and zero cookies.</p>
+            <div class="card-footer">
+              <span class="badge badge-muted" data-i18n="badgeComingSoon">Coming soon</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt reveal">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <h2 data-i18n="contactTitle">Ready to build something great?</h2>
+            <p data-i18n="contactDesc" style="margin-block-end: 0;">Send us a note about your next web product or explore our E-Store demo.</p>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:hello@masarstudio.example" class="btn btn-primary" dir="ltr">hello@masarstudio.example</a>
+            <a href="store.html" class="btn btn-secondary">
+              <span data-i18n="navStore">E-Store</span>
+              <span class="icon-directional" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span data-i18n="brand">Masar Studio</span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="index.html" data-i18n="footerHome">Home</a></li>
+        <li><a href="store.html" data-i18n="footerStore">E-Store</a></li>
+        <li><a href="legal.html#privacy" data-i18n="footerPrivacy">Privacy Policy</a></li>
+        <li><a href="legal.html#terms" data-i18n="footerTerms">Terms &amp; Conditions</a></li>
+      </ul>
+      <p class="footer-copy" data-i18n="footerCopy">© 2026 Masar Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/landing.js"></script>
+</body>
+</html>
