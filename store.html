@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Store — Masar Studio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skipLink">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span data-i18n="brand">Masar Studio</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="index.html#services" data-i18n="navServices">Services</a>
+        <a href="index.html#projects" data-i18n="navProjects">Projects</a>
+        <a href="store.html" aria-current="page" data-i18n="navStore">E-Store</a>
+        <a href="index.html#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="cart-open-btn" type="button" class="btn btn-ghost btn-icon" data-i18n-aria="cartAria" aria-label="Open shopping cart">
+          <span aria-hidden="true">🛒</span>
+          <span id="cart-badge" class="cart-badge" aria-live="polite">0</span>
+        </button>
+        <button id="lang-toggle" type="button" class="btn btn-ghost" aria-label="Switch language to Arabic">العربية</button>
+        <button id="theme-toggle" type="button" class="btn btn-ghost btn-icon" aria-label="Switch to dark mode" aria-pressed="false">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <div class="store-header">
+        <h1 data-i18n="storeTitle">Masar E-Store</h1>
+        <p data-i18n="storeSubtitle">Browse sample products from Fake Store API with search, filters, sorting, pagination, and a local cart.</p>
+      </div>
+
+      <!-- Controls: Search, Category Filter, Sort -->
+      <section class="store-controls" aria-label="Product filters">
+        <div class="control-group">
+          <label for="search-input" data-i18n="searchLabel">Search products</label>
+          <input
+            id="search-input"
+            type="search"
+            class="input"
+            data-i18n-placeholder="searchPlaceholder"
+            placeholder="Search by product title..."
+          />
+        </div>
+
+        <div class="control-group">
+          <label for="category-select" data-i18n="categoryLabel">Category</label>
+          <div id="category-skeleton" class="skeleton skeleton-select" aria-hidden="true"></div>
+          <select id="category-select" class="select" hidden>
+            <option value="all">All categories</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="sort-select" data-i18n="sortLabel">Sort by</label>
+          <select id="sort-select" class="select">
+            <option value="default" data-i18n="sortDefault">Featured</option>
+            <option value="price-asc" data-i18n="sortLowHigh">Price: Low to High</option>
+            <option value="price-desc" data-i18n="sortHighLow">Price: High to Low</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Toolbar: Results Status & View Toggle -->
+      <div class="store-toolbar">
+        <p id="status-text" class="store-status-text" aria-live="polite"></p>
+        <div class="view-toggle" role="group" aria-label="View mode">
+          <button id="view-grid-btn" type="button" aria-pressed="true" data-i18n="viewGrid">Grid</button>
+          <button id="view-list-btn" type="button" aria-pressed="false" data-i18n="viewList">List</button>
+        </div>
+      </div>
+
+      <!-- Products Container -->
+      <section id="products-container" class="products-grid" aria-label="Products"></section>
+
+      <!-- Pagination -->
+      <nav id="pagination" class="pagination" aria-label="Pagination"></nav>
+    </div>
+  </main>
+
+  <!-- Product Details Modal (<dialog>) -->
+  <dialog id="product-modal" class="modal" aria-labelledby="product-modal-title">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="product-modal-title" data-i18n="detailsHeading">Product Details</h2>
+        <button id="product-modal-close" type="button" class="btn btn-ghost btn-icon" aria-label="Close product details">✕</button>
+      </div>
+      <div id="product-modal-body" class="modal-body"></div>
+    </div>
+  </dialog>
+
+  <!-- Shopping Cart Modal (<dialog>) -->
+  <dialog id="cart-modal" class="modal" aria-labelledby="cart-modal-title">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="cart-modal-title" data-i18n="cartHeading">Shopping Cart</h2>
+        <button id="cart-modal-close" type="button" class="btn btn-ghost btn-icon" aria-label="Close shopping cart">✕</button>
+      </div>
+      <div id="cart-modal-body" class="modal-body"></div>
+      <div id="cart-modal-footer" class="modal-footer"></div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span data-i18n="brand">Masar Studio</span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="index.html" data-i18n="footerHome">Home</a></li>
+        <li><a href="store.html" data-i18n="footerStore">E-Store</a></li>
+        <li><a href="legal.html#privacy" data-i18n="footerPrivacy">Privacy Policy</a></li>
+        <li><a href="legal.html#terms" data-i18n="footerTerms">Terms &amp; Conditions</a></li>
+      </ul>
+      <p class="footer-copy" data-i18n="footerCopy">© 2026 Masar Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/store.js"></script>
+</body>
+</html>
