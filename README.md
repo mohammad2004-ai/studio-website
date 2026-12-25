@@ -2,9 +2,10 @@
 
 A 3-page bilingual (**English LTR / Arabic RTL**) software studio website built with **semantic HTML, modern CSS, and vanilla JavaScript** — no frameworks, no backend, no database, and strictly relative paths throughout.
 
-## Live Repository
+## Live Demo & Repository
 
-- GitHub: <https://github.com/mohammad2004-ai/studio-website>
+- **Live Site (GitHub Pages):** <https://mohammad2004-ai.github.io/studio-website/>
+- **GitHub Repository:** <https://github.com/mohammad2004-ai/studio-website>
 
 ## Project Structure
 
