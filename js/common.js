@@ -1,5 +1,6 @@
 /* ==========================================================================
    Masar Studio — Shared Utilities (Theme, Language/RTL, Headroom Header)
+   Clean, production-grade interactions — crisp SVG icons, no gimmicks.
    ========================================================================== */
 
 (function () {
@@ -7,6 +8,11 @@
 
   const THEME_KEY = "masar_theme";
   const LANG_KEY = "masar_lang";
+
+  const SUN_SVG =
+    '<svg class="svg-icon svg-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>';
+  const MOON_SVG =
+    '<svg class="svg-icon svg-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
 
   const SHARED_I18N = {
     en: {
@@ -66,7 +72,7 @@
     const btn = document.getElementById("theme-toggle");
     if (btn) {
       const lang = getActiveLang();
-      btn.textContent = theme === "dark" ? "☀️" : "🌙";
+      btn.innerHTML = theme === "dark" ? SUN_SVG : MOON_SVG;
       btn.setAttribute(
         "aria-label",
         theme === "dark" ? SHARED_I18N[lang].themeLightAria : SHARED_I18N[lang].themeDarkAria
@@ -159,66 +165,6 @@
     );
   }
 
-  function initAmbientOrbs() {
-    if (document.querySelector(".ambient-bg")) return;
-    const bg = document.createElement("div");
-    bg.className = "ambient-bg";
-    bg.setAttribute("aria-hidden", "true");
-    ["orb orb-1", "orb orb-2", "orb orb-3"].forEach((cls) => {
-      const orb = document.createElement("span");
-      orb.className = cls;
-      bg.appendChild(orb);
-    });
-    document.body.prepend(bg);
-  }
-
-  function init3DTilt() {
-    const prefersReducedMotion =
-      window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const isFinePointer =
-      window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-    if (prefersReducedMotion || !isFinePointer) return;
-
-    const SELECTOR = ".card:not(.card--disabled), .product-card, .hero-visual";
-    let activeCard = null;
-
-    function resetCard(card) {
-      if (!card) return;
-      card.classList.remove("is-tilting");
-      card.style.removeProperty("--rx");
-      card.style.removeProperty("--ry");
-      card.style.removeProperty("--mx");
-      card.style.removeProperty("--my");
-    }
-
-    document.addEventListener("pointermove", (event) => {
-      const target = event.target.closest(SELECTOR);
-      if (target !== activeCard) {
-        resetCard(activeCard);
-        activeCard = target;
-      }
-      if (!activeCard) return;
-
-      const rect = activeCard.getBoundingClientRect();
-      const px = (event.clientX - rect.left) / rect.width;
-      const py = (event.clientY - rect.top) / rect.height;
-      const maxTilt = activeCard.classList.contains("hero-visual") ? 6 : 8;
-      const ry = (px - 0.5) * maxTilt * 2;
-      const rx = (0.5 - py) * maxTilt * 2;
-
-      activeCard.classList.add("is-tilting");
-      activeCard.style.setProperty("--rx", `${rx.toFixed(2)}deg`);
-      activeCard.style.setProperty("--ry", `${ry.toFixed(2)}deg`);
-      activeCard.style.setProperty("--mx", `${(px * 100).toFixed(1)}%`);
-      activeCard.style.setProperty("--my", `${(py * 100).toFixed(1)}%`);
-    });
-
-    document.addEventListener("pointerleave", () => {
-      resetCard(activeCard);
-      activeCard = null;
-    });
-  }
-
   window.StudioCommon = {
     getActiveLang,
     getActiveTheme,
@@ -239,7 +185,5 @@
 
     applyTranslations(getActiveLang());
     initHeadroomHeader();
-    initAmbientOrbs();
-    init3DTilt();
   });
 })();
