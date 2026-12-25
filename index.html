@@ -27,7 +27,9 @@
 
       <div class="header-actions">
         <button id="lang-toggle" type="button" class="btn btn-ghost" aria-label="Switch language to Arabic">العربية</button>
-        <button id="theme-toggle" type="button" class="btn btn-ghost btn-icon" aria-label="Switch to dark mode" aria-pressed="false">🌙</button>
+        <button id="theme-toggle" type="button" class="btn btn-ghost btn-icon" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="svg-icon svg-icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
       </div>
     </div>
   </header>
@@ -51,20 +53,16 @@
           </div>
         </div>
 
-        <div class="hero-visual" aria-label="Studio highlights">
-          <div class="cube-stage" aria-hidden="true">
-            <div class="cube-scene">
-              <div class="cube">
-                <span class="cube-face cube-front"></span>
-                <span class="cube-face cube-back"></span>
-                <span class="cube-face cube-right"></span>
-                <span class="cube-face cube-left"></span>
-                <span class="cube-face cube-top"></span>
-                <span class="cube-face cube-bottom"></span>
-              </div>
+        <div class="hero-visual" aria-label="Studio product preview">
+          <div class="browser-chrome" aria-hidden="true">
+            <div class="browser-dots">
+              <span></span><span></span><span></span>
             </div>
-            <p class="cube-caption" data-i18n="cubeCaption">Interactive 3D · RTL/LTR · Dark/Light</p>
+            <div class="browser-url" dir="ltr">masar.studio/store</div>
           </div>
+          <a href="store.html" class="hero-preview-link" aria-label="Open E-Store">
+            <img src="images/store-products.png" alt="Preview of the Masar E-Store interface" />
+          </a>
           <div class="hero-metrics">
             <div class="metric-box">
               <span class="metric-value">40+</span>
@@ -98,19 +96,25 @@
 
         <div class="cards-grid">
           <article class="card">
-            <div class="card-icon" aria-hidden="true">💻</div>
+            <div class="card-icon" aria-hidden="true">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </div>
             <h3 data-i18n="svc1Title">Web Applications</h3>
             <p data-i18n="svc1Desc">Fast, responsive, bilingual (RTL/LTR) interfaces built with semantic HTML, modern CSS, and clean JavaScript.</p>
           </article>
 
           <article class="card">
-            <div class="card-icon" aria-hidden="true">🎨</div>
+            <div class="card-icon" aria-hidden="true">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect></svg>
+            </div>
             <h3 data-i18n="svc2Title">UI Systems &amp; Design</h3>
             <p data-i18n="svc2Desc">Consistent component libraries with light/dark theming, accessible contrast, and smooth micro-interactions.</p>
           </article>
 
           <article class="card">
-            <div class="card-icon" aria-hidden="true">🔌</div>
+            <div class="card-icon" aria-hidden="true">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-5"></path><path d="M9 8V2"></path><path d="M15 8V2"></path><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8z"></path></svg>
+            </div>
             <h3 data-i18n="svc3Title">API &amp; Integrations</h3>
             <p data-i18n="svc3Desc">Clean client-side integrations with REST APIs, smart caching, loading states, and resilient error handling.</p>
           </article>
@@ -129,8 +133,13 @@
 
         <div class="cards-grid">
           <!-- Active Project: E-Store -->
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">🛒</div>
+          <article class="card card--project">
+            <a href="store.html" class="project-preview" aria-label="Open E-Store demo">
+              <img src="images/store-products.png" alt="Preview of Masar E-Store products catalog" loading="lazy" />
+            </a>
+            <div class="card-icon" aria-hidden="true">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            </div>
             <h3 data-i18n="proj1Title">E-Store</h3>
             <p data-i18n="proj1Desc">Interactive online storefront powered by Fake Store API with debounced search, filters, sorting, pagination, and a persistent cart.</p>
             <div class="card-footer">
@@ -143,9 +152,14 @@
           </article>
 
           <!-- Disabled Project 2 -->
-          <article class="card card--disabled" aria-disabled="true" tabindex="0">
+          <article class="card card--project card--disabled" aria-disabled="true" tabindex="0">
             <span class="card-tooltip" role="tooltip" data-i18n="tooltipUnavailable">Unavailable</span>
-            <div class="card-icon" aria-hidden="true">📋</div>
+            <div class="project-preview" aria-hidden="true">
+              <img src="images/taskflow-preview.jpg" alt="Preview of TaskFlow Board kanban workspace" loading="lazy" />
+            </div>
+            <div class="card-icon" aria-hidden="true">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><line x1="9" y1="4" x2="9" y2="20"></line><line x1="15" y1="4" x2="15" y2="20"></line></svg>
+            </div>
             <h3 data-i18n="proj2Title">TaskFlow Board</h3>
             <p data-i18n="proj2Desc">Lightweight sprint and kanban workspace built for remote product teams with offline support.</p>
             <div class="card-footer">
@@ -154,9 +168,14 @@
           </article>
 
           <!-- Disabled Project 3 -->
-          <article class="card card--disabled" aria-disabled="true" tabindex="0">
+          <article class="card card--project card--disabled" aria-disabled="true" tabindex="0">
             <span class="card-tooltip" role="tooltip" data-i18n="tooltipUnavailable">Unavailable</span>
-            <div class="card-icon" aria-hidden="true">📊</div>
+            <div class="project-preview" aria-hidden="true">
+              <img src="images/pulse-analytics-preview.jpg" alt="Preview of Pulse Analytics dashboard" loading="lazy" />
+            </div>
+            <div class="card-icon" aria-hidden="true">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+            </div>
             <h3 data-i18n="proj3Title">Pulse Analytics</h3>
             <p data-i18n="proj3Desc">Privacy-first website metrics dashboard with crisp real-time visualizations and zero cookies.</p>
             <div class="card-footer">

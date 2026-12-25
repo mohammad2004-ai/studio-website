@@ -4,17 +4,16 @@
 
 window.PAGE_I18N = {
   en: {
-    heroEyebrow: "Software Engineering Studio",
-    heroTitle: "We design & build reliable web products.",
+    heroEyebrow: "Software Engineering",
+    heroTitle: "Practical web products built to last.",
     heroLead:
-      "From responsive frontends to scalable APIs, Masar Studio partners with teams to ship clean, accessible software faster.",
-    heroPrimaryCta: "Explore E-Store Demo",
+      "Masar Studio designs and engineers responsive web applications, design systems, and API integrations for growing teams.",
+    heroPrimaryCta: "Open E-Store",
     heroSecondaryCta: "Our Services",
-    metricProjects: "Shipped Projects",
-    metricUptime: "Avg. Uptime",
-    metricAccess: "Accessibility Focus",
-    metricSpeed: "Faster Delivery",
-    cubeCaption: "Interactive 3D · RTL/LTR · Dark/Light",
+    metricProjects: "Projects delivered",
+    metricUptime: "Uptime SLA",
+    metricAccess: "WCAG-minded",
+    metricSpeed: "Release cadence",
     servicesEyebrow: "What We Do",
     servicesTitle: "Core Services",
     servicesDesc:
@@ -50,17 +49,16 @@ window.PAGE_I18N = {
       "Send us a note about your next web product or explore our E-Store demo."
   },
   ar: {
-    heroEyebrow: "استوديو هندسة برمجيات",
-    heroTitle: "نصمّم ونبني منتجات ويب موثوقة.",
+    heroEyebrow: "هندسة البرمجيات",
+    heroTitle: "منتجات ويب عملية مبنية لتدوم.",
     heroLead:
-      "من الواجهات المتجاوبة إلى ربط واجهات البرمجة (APIs)، نساعد الفرق على إطلاق برمجيات نظيفة وسريعة وسهلة الوصول.",
-    heroPrimaryCta: "تصفّح المتجر التجريبي",
+      "يصمّم استوديو مسار ويطوّر تطبيقات ويب متجاوبة وأنظمة واجهات وتكاملات API للفرق والشركات المتنامية.",
+    heroPrimaryCta: "تصفّح المتجر",
     heroSecondaryCta: "خدماتنا",
     metricProjects: "مشروعاً منجزاً",
-    metricUptime: "متوسط الجاهزية",
-    metricAccess: "تركيز على الوصول",
-    metricSpeed: "سرعة في التسليم",
-    cubeCaption: "تفاعل ثلاثي الأبعاد · RTL/LTR · داكن/فاتح",
+    metricUptime: "جاهزية التشغيل",
+    metricAccess: "دعم إمكانية الوصول",
+    metricSpeed: "وتيرة الإطلاق",
     servicesEyebrow: "ماذا نقدّم",
     servicesTitle: "الخدمات الأساسية",
     servicesDesc:
